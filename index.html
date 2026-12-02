@@ -113,8 +113,8 @@
     mask-image:linear-gradient(to top, black 30%, transparent 95%); opacity:0.4;}}
 
   .hero-bottom-fade{
-    position:absolute; bottom:0; left:0; width:100%; height:180px;
-    background:linear-gradient(to bottom, transparent 0%, rgba(8,4,3,0.75) 65%, var(--bg) 100%);
+    position:absolute; bottom:0; left:0; width:100%; height:clamp(180px,30vh,340px);
+    background:linear-gradient(to bottom, transparent 0%, rgba(8,4,3,0.82) 62%, var(--bg) 94%);
     pointer-events:none; z-index:2;
   }
 
@@ -258,25 +258,6 @@
   </div>
 
   <div class="hero-bottom-fade"></div>
-  <div class="embers" aria-hidden="true">
-    <i style="--x:2%;--size:1px;--time:5s;--delay:-0.00s;--drift:13px;--rise:-75px"></i>
-    <i style="--x:5%;--size:2px;--time:6s;--delay:-3.73s;--drift:30px;--rise:-104px"></i>
-    <i style="--x:8%;--size:3px;--time:7s;--delay:-7.46s;--drift:47px;--rise:-133px"></i>
-    <i style="--x:11%;--size:1px;--time:8s;--delay:-1.19s;--drift:64px;--rise:-162px"></i>
-    <i style="--x:13%;--size:2px;--time:9s;--delay:-4.92s;--drift:19px;--rise:-191px"></i>
-    <i style="--x:16%;--size:3px;--time:10s;--delay:-8.65s;--drift:36px;--rise:-220px"></i>
-    <i style="--x:19%;--size:1px;--time:5s;--delay:-2.38s;--drift:53px;--rise:-249px"></i>
-    <i style="--x:22%;--size:2px;--time:6s;--delay:-6.11s;--drift:70px;--rise:-93px"></i>
-    <i style="--x:26%;--size:3px;--time:7s;--delay:-9.84s;--drift:25px;--rise:-122px"></i>
-    <i style="--x:30%;--size:1px;--time:8s;--delay:-3.57s;--drift:42px;--rise:-151px"></i>
-    <i style="--x:34%;--size:2px;--time:9s;--delay:-7.30s;--drift:59px;--rise:-180px"></i>
-    <i style="--x:39%;--size:3px;--time:10s;--delay:-1.03s;--drift:14px;--rise:-209px"></i>
-    <i style="--x:42%;--size:1px;--time:5s;--delay:-4.76s;--drift:31px;--rise:-238px"></i>
-    <i style="--x:47%;--size:2px;--time:6s;--delay:-8.49s;--drift:48px;--rise:-82px"></i>
-    <i style="--x:52%;--size:3px;--time:7s;--delay:-2.22s;--drift:65px;--rise:-111px"></i>
-    <i style="--x:56%;--size:1px;--time:8s;--delay:-5.95s;--drift:20px;--rise:-140px"></i>
-    <i style="--x:62%;--size:2px;--time:9s;--delay:-9.68s;--drift:37px;--rise:-169px"></i>
-  </div>
 
   <div class="hero-main">
     <div class="hero-about-header">
