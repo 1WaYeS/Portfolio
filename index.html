@@ -207,6 +207,24 @@
   .contact-list a:last-child{border-bottom:1px solid var(--hair);}
   .contact-list a:hover{color:var(--ivory); padding-left:10px;}
   .contact-list a span:last-child{color:var(--red-bright); font-size:16px;}
+
+  /* Rising embers sit behind section content. */
+  .embers{position:absolute; inset:auto 0 0; height:clamp(140px,28vw,300px); z-index:3; overflow:hidden; pointer-events:none; background:radial-gradient(ellipse at 18% 115%,rgba(146,24,5,.42),transparent 58%);}
+  #contact .embers{z-index:0; background:radial-gradient(ellipse at 8% 112%,rgba(146,24,5,.38),transparent 45%),radial-gradient(ellipse at 94% 112%,rgba(146,24,5,.32),transparent 45%);}
+  #contact > .container{position:relative; z-index:1;}
+  .embers i{position:absolute; left:var(--x); bottom:0; width:var(--size); height:calc(var(--size) * 2.6); border-radius:50%; background:#ffb153; box-shadow:0 0 7px 2px #ef461c88; opacity:0; animation:ember-rise var(--time) var(--delay) linear infinite;}
+  @keyframes ember-rise{
+    0%{opacity:0; transform:translate3d(0,12px,0) rotate(23deg);}
+    22%{opacity:.9;}
+    65%{opacity:.55;}
+    100%{opacity:0; transform:translate3d(var(--drift),var(--rise),0) rotate(29deg) scale(.35);}
+  }
+  @media(prefers-reduced-motion:reduce){.embers i{display:none;}}
+  .project-repository{display:block; text-decoration:none;}
+  .project-repository:focus-visible{outline:2px solid #ffb153; outline-offset:4px;}
+  .project-repository .work-meta{display:grid; align-content:center; min-height:160px; gap:6px; background:radial-gradient(ellipse at 0 100%,rgba(92,13,6,.28),transparent 75%);}
+  .project-repository .work-title{display:flex; justify-content:space-between; align-items:center; gap:12px;}
+  .project-repository .work-title span{color:var(--red-bright);}
 </style>
 </head>
 <body>
@@ -240,6 +258,25 @@
   </div>
 
   <div class="hero-bottom-fade"></div>
+  <div class="embers" aria-hidden="true">
+    <i style="--x:2%;--size:1px;--time:5s;--delay:-0.00s;--drift:13px;--rise:-75px"></i>
+    <i style="--x:5%;--size:2px;--time:6s;--delay:-3.73s;--drift:30px;--rise:-104px"></i>
+    <i style="--x:8%;--size:3px;--time:7s;--delay:-7.46s;--drift:47px;--rise:-133px"></i>
+    <i style="--x:11%;--size:1px;--time:8s;--delay:-1.19s;--drift:64px;--rise:-162px"></i>
+    <i style="--x:13%;--size:2px;--time:9s;--delay:-4.92s;--drift:19px;--rise:-191px"></i>
+    <i style="--x:16%;--size:3px;--time:10s;--delay:-8.65s;--drift:36px;--rise:-220px"></i>
+    <i style="--x:19%;--size:1px;--time:5s;--delay:-2.38s;--drift:53px;--rise:-249px"></i>
+    <i style="--x:22%;--size:2px;--time:6s;--delay:-6.11s;--drift:70px;--rise:-93px"></i>
+    <i style="--x:26%;--size:3px;--time:7s;--delay:-9.84s;--drift:25px;--rise:-122px"></i>
+    <i style="--x:30%;--size:1px;--time:8s;--delay:-3.57s;--drift:42px;--rise:-151px"></i>
+    <i style="--x:34%;--size:2px;--time:9s;--delay:-7.30s;--drift:59px;--rise:-180px"></i>
+    <i style="--x:39%;--size:3px;--time:10s;--delay:-1.03s;--drift:14px;--rise:-209px"></i>
+    <i style="--x:42%;--size:1px;--time:5s;--delay:-4.76s;--drift:31px;--rise:-238px"></i>
+    <i style="--x:47%;--size:2px;--time:6s;--delay:-8.49s;--drift:48px;--rise:-82px"></i>
+    <i style="--x:52%;--size:3px;--time:7s;--delay:-2.22s;--drift:65px;--rise:-111px"></i>
+    <i style="--x:56%;--size:1px;--time:8s;--delay:-5.95s;--drift:20px;--rise:-140px"></i>
+    <i style="--x:62%;--size:2px;--time:9s;--delay:-9.68s;--drift:37px;--rise:-169px"></i>
+  </div>
 
   <div class="hero-main">
     <div class="hero-about-header">
@@ -290,11 +327,45 @@
           <div class="work-sub">food ad</div>
         </div>
       </div>
+      <a class="work-card project-repository" href="https://github.com/1WaYeS/-DESYR-">
+        <div class="work-meta">
+          <div class="work-num">GitHub</div>
+          <h3 class="work-title">Desire <span aria-hidden="true">&#8599;</span></h3>
+          <p class="work-sub">Interactive fashion magazines and shopping</p>
+        </div>
+      </a>
+      <a class="work-card project-repository" href="https://github.com/1WaYeS/Drape">
+        <div class="work-meta">
+          <div class="work-num">GitHub</div>
+          <h3 class="work-title">Drape <span aria-hidden="true">&#8599;</span></h3>
+          <p class="work-sub">Fashion fitting and sizing experience</p>
+        </div>
+      </a>
     </div>
   </div>
 </section>
 
 <section id="contact">
+  <div class="embers" aria-hidden="true">
+    <i style="--x:1%;--size:1px;--time:5s;--delay:-0.00s;--drift:13px;--rise:-75px"></i>
+    <i style="--x:3%;--size:2px;--time:6s;--delay:-3.73s;--drift:30px;--rise:-104px"></i>
+    <i style="--x:5%;--size:3px;--time:7s;--delay:-7.46s;--drift:47px;--rise:-133px"></i>
+    <i style="--x:8%;--size:1px;--time:8s;--delay:-1.19s;--drift:64px;--rise:-162px"></i>
+    <i style="--x:11%;--size:2px;--time:9s;--delay:-4.92s;--drift:19px;--rise:-191px"></i>
+    <i style="--x:14%;--size:3px;--time:10s;--delay:-8.65s;--drift:36px;--rise:-220px"></i>
+    <i style="--x:18%;--size:1px;--time:5s;--delay:-2.38s;--drift:53px;--rise:-249px"></i>
+    <i style="--x:24%;--size:2px;--time:6s;--delay:-6.11s;--drift:70px;--rise:-93px"></i>
+    <i style="--x:40%;--size:3px;--time:7s;--delay:-9.84s;--drift:25px;--rise:-122px"></i>
+    <i style="--x:56%;--size:1px;--time:8s;--delay:-3.57s;--drift:42px;--rise:-151px"></i>
+    <i style="--x:70%;--size:2px;--time:9s;--delay:-7.30s;--drift:59px;--rise:-180px"></i>
+    <i style="--x:82%;--size:3px;--time:10s;--delay:-1.03s;--drift:14px;--rise:-209px"></i>
+    <i style="--x:85%;--size:1px;--time:5s;--delay:-4.76s;--drift:31px;--rise:-238px"></i>
+    <i style="--x:88%;--size:2px;--time:6s;--delay:-8.49s;--drift:48px;--rise:-82px"></i>
+    <i style="--x:90%;--size:3px;--time:7s;--delay:-2.22s;--drift:65px;--rise:-111px"></i>
+    <i style="--x:93%;--size:1px;--time:8s;--delay:-5.95s;--drift:20px;--rise:-140px"></i>
+    <i style="--x:96%;--size:2px;--time:9s;--delay:-9.68s;--drift:37px;--rise:-169px"></i>
+    <i style="--x:98%;--size:3px;--time:10s;--delay:-3.41s;--drift:54px;--rise:-198px"></i>
+  </div>
   <div class="container">
     <div class="section-head">
       <div>
