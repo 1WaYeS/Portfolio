@@ -226,6 +226,19 @@
   .project-repository .work-meta{background:linear-gradient(transparent,var(--bg-deep));}
   .project-repository .work-title{display:flex; justify-content:space-between; align-items:center; gap:12px;}
   .project-repository .work-title span{color:var(--red-bright);}
+
+  .contributions { margin-top: clamp(48px, 7vw, 84px); }
+  .contributions-heading { margin-bottom: 24px; font-size: clamp(24px, 3vw, 34px); }
+  .contributions-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 34px); }
+  .contribution { display: flex; flex-direction: column; gap: 14px; padding: clamp(20px, 3vw, 32px); border: 1px solid var(--hair); background: var(--bg-deep); }
+  .contribution-title { font: 600 24px 'Cinzel', serif; color: var(--ivory); }
+  .contribution-disciplines { font: 400 11px/1.65 'IBM Plex Mono', monospace; color: #e58c7c; }
+  .contribution p:not(.contribution-disciplines), .contribution li { font-size: 18px; line-height: 1.45; color: var(--ivory-dim); }
+  .contribution ul { padding-inline-start: 1.15em; }
+  .contribution li + li { margin-top: 5px; }
+  .contribution li::marker { color: #e58c7c; }
+  .contribution-status { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--hair); }
+  @media (max-width: 850px) { .contributions-grid { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -316,6 +329,33 @@
           <p class="work-sub">Fashion fitting and sizing experience</p>
         </div>
       </a>
+    </div>
+    <div class="contributions" aria-labelledby="contributions-heading">
+      <h2 class="section-title contributions-heading" id="contributions-heading">My Role &amp; Contribution</h2>
+      <div class="contributions-grid">
+        <article class="contribution">
+          <h3 class="contribution-title">DESYR</h3>
+          <p class="contribution-disciplines">Creative Direction · UI/UX Design · System Planning · Interactive Development</p>
+          <p>Although DESYR was submitted as a university group project, I independently led the concept, visual design and core implementation. I turned the original business idea into a fashion shopping prototype built around interactive magazines.</p>
+          <ul>
+            <li>Created the brand identity, editorial direction and magazine-style interface.</li>
+            <li>Planned the frontend and backend architecture and built size recommendations, outfit pairing and price alerts.</li>
+            <li>Used AI-assisted development for implementation, integration and testing.</li>
+          </ul>
+          <p class="contribution-status"><strong>Status:</strong> Academic interactive prototype in ongoing development.</p>
+        </article>
+        <article class="contribution">
+          <h3 class="contribution-title">DЯAPE</h3>
+          <p class="contribution-disciplines">Creative Direction · Brand Identity · UI Design · Interactive Development</p>
+          <p>I conceived, designed and built DЯAPE independently as a university prototype exploring virtual fashion fitting, from brand identity and interface design through system planning and AI-assisted implementation.</p>
+          <ul>
+            <li>Created the camera-based homepage and designed its cinematic transitions, hover effects and sound.</li>
+            <li>Designed the virtual fitting room and experimented with virtual try-on APIs.</li>
+            <li>Developed a B2B service concept and subscription model.</li>
+          </ul>
+          <p class="contribution-status"><strong>Status:</strong> Independent prototype in ongoing development.</p>
+        </article>
+      </div>
     </div>
   </div>
 </section>
