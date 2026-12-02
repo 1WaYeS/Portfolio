@@ -165,8 +165,8 @@
   .section-note{font-size:16px; color:var(--muted); max-width:320px; font-style:italic; line-height:1.6;}
 
   /* ---------- WORK / VIDEO REEL ---------- */
-  .work-grid{display:grid; grid-template-columns:1fr 1fr; gap:34px;}
-  @media(max-width:800px){.work-grid{grid-template-columns:1fr;}}
+  .work-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(16px,2.4vw,34px);}
+  @media(max-width:850px){.work-grid{grid-template-columns:1fr;}}
   .work-card{
     background:var(--bg-deep); border:1px solid var(--hair); overflow:hidden;
     transition:border-color .3s ease, transform .3s ease;
@@ -186,7 +186,7 @@
   }
   .work-placeholder svg{width:46px; height:46px; opacity:0.7;}
   .work-placeholder span{font-family:'IBM Plex Mono', monospace; font-size:11px; letter-spacing:0.12em; text-transform:uppercase;}
-  .work-meta{padding:24px 26px;}
+  .work-meta{padding:24px 26px; min-height:142px;}
   .work-num{font-family:'IBM Plex Mono', monospace; font-size:11px; color:var(--red-bright); letter-spacing:0.14em; margin-bottom:8px;}
   .work-title{font-family:'Cinzel', serif; font-size:21px; text-transform:uppercase; letter-spacing:0.03em; color:var(--ivory);}
   .work-sub{font-size:15px; color:var(--ivory-dim); margin-top:6px; font-style:italic;}
@@ -220,9 +220,9 @@
     100%{opacity:0; transform:translate3d(var(--drift),var(--rise),0) rotate(29deg) scale(.35);}
   }
   @media(prefers-reduced-motion:reduce){.embers i{display:none;}}
-  .project-repository{display:block; text-decoration:none;}
+  .project-repository{display:grid; align-content:end; text-decoration:none; background:radial-gradient(ellipse at 15% 85%,var(--red-deep),transparent 75%),var(--bg-deep); }
   .project-repository:focus-visible{outline:2px solid #ffb153; outline-offset:4px;}
-  .project-repository .work-meta{display:grid; align-content:center; min-height:160px; gap:6px; background:radial-gradient(ellipse at 0 100%,rgba(92,13,6,.28),transparent 75%);}
+  .project-repository .work-meta{background:linear-gradient(transparent,var(--bg-deep));}
   .project-repository .work-title{display:flex; justify-content:space-between; align-items:center; gap:12px;}
   .project-repository .work-title span{color:var(--red-bright);}
 </style>
@@ -293,19 +293,6 @@
           <div class="work-num">Spot I — 2026</div>
           <div class="work-title">AI AirPods</div>
           <div class="work-sub">AI-generated product ad</div>
-        </div>
-      </div>
-      <div class="work-card">
-        <div class="work-media">
-          <video controls preload="metadata" playsinline>
-            <source src="cheatmeal.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-          </video>
-        </div>
-        <div class="work-meta">
-          <div class="work-num">Spot II — 2026</div>
-          <div class="work-title">Burrito</div>
-          <div class="work-sub">food ad</div>
         </div>
       </div>
       <a class="work-card project-repository" href="https://1wayes.github.io/-DESYR-/">
