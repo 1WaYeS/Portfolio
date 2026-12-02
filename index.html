@@ -239,6 +239,12 @@
   .contribution li::marker { color: #e58c7c; }
   .contribution-status { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--hair); }
   @media (max-width: 850px) { .contributions-grid { grid-template-columns: 1fr; } }
+  .project-details { margin-top: auto; border-top: 1px solid var(--hair); padding-top: 12px; color: var(--ivory-dim); }
+  .project-details summary { color: var(--ivory); cursor: pointer; font: 400 12px/1.6 'IBM Plex Mono', monospace; }
+  .project-details dl { margin-top: 14px; font-size: 17px; line-height: 1.35; }
+  .project-details dt { color: #e58c7c; font-weight: 600; }
+  .project-details dd + dt { margin-top: 9px; }
+  .project-details a { color: var(--ivory); text-underline-offset: 3px; }
 </style>
 </head>
 <body>
@@ -315,7 +321,7 @@
         </div>
         <div class="work-meta">
           <div class="work-num">Visit website</div>
-          <h3 class="work-title">Desire <span aria-hidden="true">&#8599;</span></h3>
+          <h3 class="work-title">DESYR <span aria-hidden="true">&#8599;</span></h3>
           <p class="work-sub">Interactive fashion magazines and shopping</p>
         </div>
       </a>
@@ -325,7 +331,7 @@
         </div>
         <div class="work-meta">
           <div class="work-num">Visit website</div>
-          <h3 class="work-title">Drape <span aria-hidden="true">&#8599;</span></h3>
+          <h3 class="work-title">DЯAPE <span aria-hidden="true">&#8599;</span></h3>
           <p class="work-sub">Fashion fitting and sizing experience</p>
         </div>
       </a>
@@ -343,6 +349,16 @@
           </ul>
           <p class="contribution-status"><strong>Project Type:</strong> Independent creative experiment.</p>
           <p><em>Unofficial concept advertisement, not commissioned by or affiliated with Apple.</em></p>
+          <details class="project-details">
+            <summary aria-label="Technical details for AirPods">Technical details</summary>
+            <dl>
+              <dt>Technologies</dt><dd>AI-assisted visual generation, MP4 and HTML5 video</dd>
+              <dt>Interactive features</dt><dd>On-page playback, seeking and fullscreen controls</dd>
+              <dt>Technical challenges</dt><dd>Keeping generated shots visually consistent and shaping the pacing across edits</dd>
+              <dt>Development status</dt><dd>Concept ad available to watch</dd>
+              <dt>GitHub repository</dt><dd><a href="https://github.com/1WaYeS/Portfolio">Portfolio repository (hosts the ad) ↗</a></dd>
+            </dl>
+          </details>
         </article>
         <article class="contribution">
           <h3 class="contribution-title">DESYR</h3>
@@ -353,7 +369,16 @@
             <li>Planned the frontend and backend architecture and built size recommendations, outfit pairing and price alerts.</li>
             <li>Used AI-assisted development for implementation, integration and testing.</li>
           </ul>
-          <p class="contribution-status"><strong>Status:</strong> Academic interactive prototype in ongoing development.</p>
+          <details class="project-details">
+            <summary aria-label="Technical details for DESYR">Technical details</summary>
+            <dl>
+              <dt>Technologies</dt><dd>React, TypeScript, Vite, StPageFlip and Django</dd>
+              <dt>Interactive features</dt><dd>Interactive magazines, size recommendations, outfit pairing and price alerts</dd>
+              <dt>Technical challenges</dt><dd>Keeping controls usable during page turns and connecting the editorial interface to shopping workflows</dd>
+              <dt>Development status</dt><dd>Academic prototype in ongoing development</dd>
+              <dt>GitHub repository</dt><dd><a href="https://github.com/1WaYeS/-DESYR-">DESYR repository ↗</a></dd>
+            </dl>
+          </details>
         </article>
         <article class="contribution">
           <h3 class="contribution-title">DЯAPE</h3>
@@ -364,7 +389,16 @@
             <li>Designed the virtual fitting room and experimented with virtual try-on APIs.</li>
             <li>Developed a B2B service concept and subscription model.</li>
           </ul>
-          <p class="contribution-status"><strong>Status:</strong> Independent prototype in ongoing development.</p>
+          <details class="project-details">
+            <summary aria-label="Technical details for DЯAPE">Technical details</summary>
+            <dl>
+              <dt>Technologies</dt><dd>JavaScript, browser camera APIs, Node.js and Decart Lucy API experimentation</dd>
+              <dt>Interactive features</dt><dd>Draggable clothing homepage, camera fitting preview and sizing tools</dd>
+              <dt>Technical challenges</dt><dd>Camera permissions and using short-lived tokens for live try-on</dd>
+              <dt>Development status</dt><dd>Independent prototype in ongoing development. The public demo includes a local camera preview.</dd>
+              <dt>GitHub repository</dt><dd><a href="https://github.com/1WaYeS/Drape">DЯAPE repository ↗</a></dd>
+            </dl>
+          </details>
         </article>
       </div>
     </div>
@@ -407,6 +441,7 @@
         <a href="mailto:syedwayes23@gmail.com"><span>Email</span><span>&#8594;</span></a>
         <a href="https://www.instagram.com/_wise.af/" target="_blank" rel="noopener"><span>Instagram</span><span>&#8594;</span></a>
         <a href="https://www.facebook.com/syed.wayes.2024/" target="_blank" rel="noopener"><span>Facebook</span><span>&#8594;</span></a>
+        <a href="https://github.com/1WaYeS" target="_blank" rel="noopener"><span>GitHub</span><span>&#8594;</span></a>
       </div>
     </div>
   </div>
